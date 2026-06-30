@@ -1,1 +1,16 @@
-# Profyle-Publishing-Portfolio
+<h1>HELLO, I'M MYLES SMALLS! <br/> 
+  <h2> CYBERSECURITY MAJOR </h2>
+
+
+  <h2> MY CYBERSECURITY PROJECTS:</h2>
+
+- <b>[COLLEGE/UNIVERSIRTY] [PROGRAM NAME]</b>
+  - [PROJECT #1 TITLE](LINK)
+  - [PROJECT #2 TITLE](LINK)
+  - [PROJECT #3 TITLE](LINK)
+ 
+<h2> MY WEBSITES:</h2>
+ 
+   - DIGITAL HANDS CYBERSECURITY TRAINING PROJECTS (https://drive.google.com/drive/folders/1nHLm2H-beQ2YtKgcQ72bv1H9yfBFb_-C?usp=sharing)
+   - [WEBSITE #2 TITLE](LINK)
+   - [WEBSITE #3 TITLE](LINK)
