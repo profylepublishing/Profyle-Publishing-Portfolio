@@ -11,6 +11,6 @@
  
 <h2> MY WEBSITES:</h2>
  
-   - DIGITAL HANDS CYBERSECURITY TRAINING PROJECTS (https://drive.google.com/drive/folders/1nHLm2H-beQ2YtKgcQ72bv1H9yfBFb_-C?usp=sharing)
+   - DIGITAL HANDS CYBERSECURITY TRAINING PROJECTS https://drive.google.com/drive/folders/1nHLm2H-beQ2YtKgcQ72bv1H9yfBFb_-C?usp=sharing
    - [WEBSITE #2 TITLE](LINK)
    - [WEBSITE #3 TITLE](LINK)
